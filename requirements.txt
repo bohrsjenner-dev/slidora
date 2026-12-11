@@ -1,0 +1,6 @@
+flask
+edge-tts
+waitress
+numpy
+pillow
+onnxruntime
